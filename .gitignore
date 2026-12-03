@@ -1,0 +1,17 @@
+# secrets and credentials
+*.json
+.env
+*.pem
+
+# python
+__pycache__/
+.venv/
+
+# dbt / terraform
+target/
+dbt_packages/
+logs/
+.terraform/
+*.tfstate
+*.tfstate.backup
+EOF
